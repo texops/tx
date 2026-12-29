@@ -9,6 +9,8 @@ const config: Config = {
 
   future: {
     v4: true,
+    // swc refuses to load on Cloudflare Workers Builds because of its cache directory permissions.
+    faster: false,
   },
 
   url: 'https://texops.dev',
