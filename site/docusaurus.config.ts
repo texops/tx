@@ -9,7 +9,7 @@ const config: Config = {
 
   future: {
     v4: true,
-    // swc refuses to load on Cloudflare Workers Builds because of its cache directory permissions.
+    // v4 would turn this on, but it needs @docusaurus/faster, which is not installed.
     faster: false,
   },
 

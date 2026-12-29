@@ -3,6 +3,7 @@
 
 # Production
 /build
+/.cloudflare
 
 # Generated files
 .docusaurus
